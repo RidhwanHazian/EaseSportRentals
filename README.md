@@ -28,6 +28,45 @@ This system supports both **customers** and **staff**, including court/non-court
 
 ---
 
+📊 Example Output
+******* WELCOME TO EASESPORTRENTALS !!!! *******
+
+Choose User Type:
+1) Customer
+2) Staff
+Enter choice: 1
+
+Enter your name         : Ali
+Enter your IC number    : 010203040506
+Enter your phone number : 0123456789
+Enter your age          : 18
+...
+Grand Total : RM45.00
+******************** THANK YOU **********************
+
+---
+🔄 Program Flow
+
+flowchart TD
+    A[Start] --> B{Choose User Type}
+    B -->|Customer| C[Enter Details]
+    C --> D[Choose Court/Non-Court Sport]
+    D --> E[Choose Weekday/Weekend]
+    E --> F[Enter Hours]
+    F --> G{Want Equipment?}
+    G -->|Yes| H[Choose Equipment]
+    G -->|No| I[Skip]
+    H --> I
+    I --> J{Membership?}
+    J --> K[Calculate Total Cost]
+    K --> L[Display Summary]
+    L --> M[End]
+    B -->|Staff| N[Staff Login]
+    N --> O[Calculate Statistics]
+    O --> M
+    
+---
+
 ## 🖥️ Installation & Usage
 
 ### 1. Clone the Repository
